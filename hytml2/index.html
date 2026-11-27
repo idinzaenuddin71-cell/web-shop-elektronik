@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VETTED TECH — Kurasi Elektronik & Rating Otomatis</title>
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-bar">
+    <a href="#" class="logo" onclick="resetFilter()">
+      <span class="logo-dot">✦</span> VETTED.
+    </a>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari gadget, laptop, audio, kamera, mouse...">
+      <button onclick="filterProduk()">Cari</button>
+    </div>
+  </header>
+
+  <!-- Sub Navigasi Khusus Elektronik -->
+  <nav class="sub-nav" id="subNav">
+    <a href="#" class="active" data-cat="semua">Semua Elektronik</a>
+    <a href="#" data-cat="smartphone">Smartphone & Tablet</a>
+    <a href="#" data-cat="komputer">Laptop & Monitor</a>
+    <a href="#" data-cat="audio">Audio & TWS</a>
+    <a href="#" data-cat="kamera">Kamera & Lensa</a>
+    <a href="#" data-cat="smarthome">Smart Home & TV</a>
+    <a href="#" data-cat="aksesoris">Aksesoris & Daya</a>
+  </nav>
+
+  <!-- Banner Editorial -->
+  <div class="promo-banner" id="banner">
+    <span>✦ Kurasi gadget resmi bergaransi • Rating otomatis berbasis ulasan • Penjual terverifikasi</span>
+    <button class="close-banner" onclick="document.getElementById('banner').style.display='none'">✕</button>
+  </div>
+
+  <!-- Hero Editorial -->
+  <section class="editorial-hero">
+    <span class="eyebrow">EDISI ELEKTRONIK — 2026</span>
+    <h1>Teknologi Pilihan dengan <i>Presisi</i> & Harga Jujur.</h1>
+    <p>Klik bintang pada produk untuk memberi penilaian — skor kualitas dihitung secara otomatis.</p>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="container">
+    
+    <!-- Kategori Kapsul Elektronik -->
+    <div class="section-head">
+      <h2>Kategori Elektronik</h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card" data-cat="smartphone"><div class="cat-icon">📱</div><div class="cat-info"><h4>Smartphone & Tablet</h4><p>4.2K+ perangkat</p></div></div>
+      <div class="cat-card" data-cat="komputer"><div class="cat-icon">💻</div><div class="cat-info"><h4>Laptop & Monitor</h4><p>3.8K+ perangkat</p></div></div>
+      <div class="cat-card" data-cat="audio"><div class="cat-icon">🎧</div><div class="cat-info"><h4>Audio & TWS</h4><p>5.1K+ perangkat</p></div></div>
+      <div class="cat-card" data-cat="kamera"><div class="cat-icon">📷</div><div class="cat-info"><h4>Kamera & Lensa</h4><p>1.9K+ perangkat</p></div></div>
+      <div class="cat-card" data-cat="smarthome"><div class="cat-icon">📺</div><div class="cat-info"><h4>Smart Home & TV</h4><p>2.6K+ perangkat</p></div></div>
+      <div class="cat-card" data-cat="aksesoris"><div class="cat-icon">🔌</div><div class="cat-info"><h4>Aksesoris & Daya</h4><p>6.4K+ perangkat</p></div></div>
+    </div>
+
+    <!-- Katalog Penawaran Elektronik -->
+    <div class="section-head">
+      <h2 id="judulSection">Penawaran Elektronik Terverifikasi</h2>
+      <button class="reset-btn" id="btnReset" onclick="resetFilter()" style="display: none;">Tampilkan Semua</button>
+    </div>
+
+    <div class="deals-grid" id="dealsGrid">
+      
+      <!-- Produk 1: Audio -->
+      <div class="deal-card" data-cat="audio" data-link="https://shopee.co.id" data-rating="4.8" data-votes="124">
+        <div class="deal-img">
+          <span class="store-badge">Shopee Mall</span>
+          <img src="https://images.tokopedia.net/img/cache/700/aphluv/1997/1/1/db7bd619ca36434da648fdcbcd9943e5~.jpeg.webp" alt="Sony WH-1000XM5 Headphones">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">Sony WH-1000XM5 Wireless Noise Cancelling Headphones</h3>
+          </div>
+          <div class="deal-bottom">
+            <div class="price-row">
+              <span class="price-now">Rp 4.299.000</span>
+              <span class="price-old">Rp 5.399.000</span>
+            </div>
+            <div class="deal-footer">
+              <span class="save-text">Hemat Rp 1,1 Jt</span>
+              <span class="cta-link">Lihat Penawaran →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 2: Smartphone -->
+      <div class="deal-card" data-cat="smartphone" data-link="https://tokopedia.com" data-rating="4.9" data-votes="210">
+        <div class="deal-img">
+          <span class="store-badge dark">Official Store</span>
+          <img src="https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/e6de178fbd0f4d1283aa160059ec3dec~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1795820886&x-signature=0oTQ%2B3m3rLP6sRRTRVdSt7%2Bf5Q8%3D&x-signature-webp=BDZRAAPAy4Au7cFRgo7H1dFzWUk%3D" alt="iPhone 15 Pro Max">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">iPhone 15 Pro Max 256GB Natural Titanium Resmi iBox</h3>
+          </div>
+          <div class="deal-bottom">
+            <div class="price-row">
+              <span class="price-now">Rp 21.499.000</span>
+              <span class="price-old">Rp 24.999.000</span>
+            </div>
+            <div class="deal-footer">
+              <span class="save-text">Hemat Rp 3,5 Jt</span>
+              <span class="cta-link">Lihat Penawaran →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 3: Kamera -->
+      <div class="deal-card" data-cat="kamera" data-link="https://tokopedia.com" data-rating="4.6" data-votes="89">
+        <div class="deal-img">
+          <span class="store-badge dark">Official Store</span>
+          <img src="https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/01e1c95fbeb741d59ebc679178886cb9~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1795820976&x-signature=9BYbNxLmKLkhQpV8sII0KpN3eqQ%3D&x-signature-webp=FoZsl%2Fn1CIOF5pdDEvmesd7bUzc%3D" alt="Canon EOS R100 Camera">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">Canon EOS R100 Mirrorless Camera dengan Lensa Kit</h3>
+          </div>
+          <div class="deal-bottom">
+            <div class="price-row">
+              <span class="price-now">Rp 6.950.000</span>
+              <span class="price-old">Rp 9.200.000</span>
+            </div>
+            <div class="deal-footer">
+              <span class="save-text">Hemat Rp 2,25 Jt</span>
+              <span class="cta-link">Lihat Penawaran →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 4: Komputer -->
+      <div class="deal-card" data-cat="komputer" data-link="https://tokopedia.com" data-rating="4.5" data-votes="64">
+        <div class="deal-img">
+          <span class="store-badge dark">Official Store</span>
+          <img src="https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/392ed667e49f429190ee95d4c74458ac~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1795821048&x-signature=29UnLIFM4wiA7HTpgJtJls%2FYi8s%3D&x-signature-webp=MShbPASa8Ra6HDHmoJrMM87RhLQ%3D" alt="Samsung 32 inch 4K Monitor">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">Samsung 32" ViewFinity S8 4K UHD IPS Monitor</h3>
+          </div>
+          <div class="deal-bottom">
+            <div class="price-row">
+              <span class="price-now">Rp 4.350.000</span>
+              <span class="price-old">Rp 5.450.000</span>
+            </div>
+            <div class="deal-footer">
+              <span class="save-text">Hemat Rp 1,1 Jt</span>
+              <span class="cta-link">Lihat Penawaran →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 5: Smart Home & TV -->
+      <div class="deal-card" data-cat="smarthome" data-link="https://shopee.co.id" data-rating="4.7" data-votes="95">
+        <div class="deal-img">
+          <span class="store-badge">Shopee Mall</span>
+          <img src="https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/5905f43013594952b0c8a660da9599e9~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1795821145&x-signature=ciOGXXM%2BMLz9otH79qTtpCmv5Sg%3D&x-signature-webp=8hlO7l%2Bbo1VnCeSoYBYECszT6Ro%3D" alt="Smart Speaker">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">Apple HomePod Mini Smart Speaker & Hub Rumah Pintar</h3>
+          </div>
+          <div class="deal-bottom">
+            <div class="price-row">
+              <span class="price-now">Rp 1.650.000</span>
+              <span class="price-old">Rp 1.999.000</span>
+            </div>
+            <div class="deal-footer">
+              <span class="save-text">Hemat Rp 349 Rb</span>
+              <span class="cta-link">Lihat Penawaran →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 6: Aksesoris & Daya -->
+      <div class="deal-card" data-cat="aksesoris" data-link="https://tokopedia.com" data-rating="4.9" data-votes="178">
+        <div class="deal-img">
+          <span class="store-badge dark">Official Store</span>
+          <img src="https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/12/12/bab8c3de-0839-4ee6-b57c-5fffaf4e47f8.jpg~tplv-aphluv4xwc-white-pad-v1:1600:1600.jpeg?lk3s=0ccea506&x-expires=1795821205&x-signature=Adr7yRkffiWWnn0OOty4KfXSzqE%3D&x-signature-webp=yGkogAT1QzYoTk%2FHF%2Fbv0BBu6vQ%3D" alt="Logitech Wireless Mouse">
+        </div>
+        <div class="deal-body">
+          <div>
+            <div class="deal-meta-top">
+              <div class="auto-rating"></div>
+              <span class="score-pill"></span>
+            </div>
+            <h3 class="deal-title">Logitech MX Master 3S Wireless Performance Mouse</h3>
+          </div>
